@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Seira — Personal Space</title>
+
+<!-- GOOGLE FONTS -->
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+  body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #1a0707; /* ultra dark maroon */
+    color: #e7dcdc;
+    line-height: 1.6;
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  /* FALLING LEAVES */
+  .leaf {
+    position: absolute;
+    color: #8b3a3a;
+    opacity: 0.6;
+    animation-name: fall;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+  }
+
+  @keyframes fall {
+    0% { transform: translateY(-50px) rotate(0deg); opacity: 0.6; }
+    100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+  }
+
+  header {
+    text-align: center;
+    padding: 80px 20px 60px;
+    background: radial-gradient(circle at top, #2c0b0d, #1a0707 70%);
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    position: relative;
+    z-index: 1;
+  }
+
+  header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px;
+    margin: 0;
+    font-weight: 600;
+    letter-spacing: 2px;
+  }
+
+  header p {
+    margin-top: 12px;
+    font-size: 13px;
+    letter-spacing: 2px;
+    text-transform: lowercase;
+    color: #bfa3a3;
+  }
+
+  section {
+    max-width: 920px;
+    margin: 60px auto;
+    padding: 0 24px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .card {
+    background: linear-gradient(180deg, #2c0b0d, #1a0707);
+    border: 1px solid rgba(81,4,0,0.2);
+    border-radius: 10px;
+
+    padding: 22px;
+    aspect-ratio: 1 / 1;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+
+    transition: all 0.3s ease;
+    cursor: pointer;
+  }
+
+  .card:hover {
+    border-color: rgba(184,92,92,0.6);
+    transform: translateY(-4px);
+  }
+
+  h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 500;
+    color: #b85c5c;
+    margin-bottom: 14px;
+    letter-spacing: 1px;
+    position: relative;
+  }
+
+  h2::after {
+    content: "";
+    display: block;
+    width: 30px;
+    height: 1px;
+    background: rgba(184,92,92,0.5);
+    margin: 10px auto 0;
+  }
+
+  p, li {
+    font-size: 14px;
+    font-weight: 300;
+    color: #dbcaca;
+  }
+
+  ul {
+    padding: 0;
+    list-style: none;
+  }
+
+  ul li {
+    margin: 8px 0;
+  }
+
+  a {
+    color: #cfa3a3;
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  footer {
+    text-align: center;
+    padding: 28px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #8f6b6b;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    position: relative;
+    z-index: 1;
+  }
+
+  @media (max-width: 900px) {
+    section {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<!-- FALLING LEAVES -->
+<div class="leaf" style="left:3%; font-size:16px; animation-duration:8s;">🍂</div>
+<div class="leaf" style="left:10%; font-size:18px; animation-duration:10s;">🍁</div>
+<div class="leaf" style="left:18%; font-size:14px; animation-duration:7s;">🍂</div>
+<div class="leaf" style="left:25%; font-size:20px; animation-duration:9s;">🍁</div>
+<div class="leaf" style="left:33%; font-size:16px; animation-duration:12s;">🍂</div>
+<div class="leaf" style="left:40%; font-size:18px; animation-duration:8s;">🍁</div>
+<div class="leaf" style="left:48%; font-size:14px; animation-duration:10s;">🍂</div>
+<div class="leaf" style="left:55%; font-size:16px; animation-duration:11s;">🍁</div>
+<div class="leaf" style="left:63%; font-size:18px; animation-duration:9s;">🍂</div>
+<div class="leaf" style="left:70%; font-size:16px; animation-duration:12s;">🍁</div>
+<div class="leaf" style="left:78%; font-size:20px; animation-duration:8s;">🍂</div>
+<div class="leaf" style="left:85%; font-size:16px; animation-duration:10s;">🍁</div>
+<div class="leaf" style="left:92%; font-size:14px; animation-duration:7s;">🍂</div>
+
+<header>
+  <h1>Seira</h1>
+  <p>personal space · reflection · becoming</p>
+</header>
+
+<section>
+  <div class="card">
+    <h2>About</h2>
+    <p>Just Seira and her wild words.</p>
+  </div>
+
+  <div class="card">
+    <h2>Focus</h2>
+    <ul>
+      <li>Poetry</li>
+      <li>Self-Talk</li>
+      <li>Love's Meaning</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Contact</h2>
+    <p><a href="mailto:shellasaskia18@gmail.com">shellasaskia18@gmail.com</a></p>
+    <p>@seir4de</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 Seira
+</footer>
+
+</body>
+</html>
